@@ -48,7 +48,7 @@
 
 ### Clone o repositório
 ```bash
-git clone https://github.com/seuusuario/clima_app.git
+git clone https://github.com/lualys/clima_app.git
 cd clima_app
 ````
 
