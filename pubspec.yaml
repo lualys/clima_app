@@ -1,0 +1,45 @@
+name: weather_app
+description: Aplicativo Flutter de previsão do tempo com tema claro/escuro e efeito glassmorphism.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🌤️ Consumo da API REST
+  http: ^1.2.2
+
+  # 💡 Gerência de estado
+  provider: ^6.1.2
+
+  # 💻 Visualização responsiva (emuladores dentro do app)
+  device_preview: ^1.2.0
+
+  fl_chart: ^0.68.0
+
+  shared_preferences: ^2.3.2
+
+  # ✨ Ícones adicionais (opcional)
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.2
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
