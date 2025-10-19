@@ -9,7 +9,7 @@
 
 ---
 
-## 🎥 Demonstração
+## Demonstração
 
 📺 Veja o app em funcionamento no YouTube:  
 👉 [**Assista ao vídeo aqui**](https://youtube.com/shorts/3Kzc78_E2Rw?feature=share)
@@ -44,21 +44,21 @@
 
 ---
 
-## ⚙️ Como Executar o Projeto
+## Como Executar o Projeto
 
-### 1️⃣ Clone o repositório
+### Clone o repositório
 ```bash
 git clone https://github.com/seuusuario/clima_app.git
 cd clima_app
 ````
 
-### 2️⃣ Instale as dependências
+### Instale as dependências
 
 ```bash
 flutter pub get
 ```
 
-### 3️⃣ Execute o app
+### Execute o app
 
 ```bash
 flutter run
@@ -82,7 +82,7 @@ const String apiKey = 'SUA_CHAVE_AQUI';
 
 ---
 
-## 🧭 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 lib/
@@ -104,7 +104,7 @@ lib/
 ```
 
 
-## 📈 Gráfico de Temperatura
+## Gráfico de Temperatura
 
 O app exibe um gráfico de linha interativo para os **próximos 6 dias**, destacando:
 
@@ -121,19 +121,4 @@ Gerado com o pacote [`fl_chart`](https://pub.dev/packages/fl_chart).
 💻 Feito com **Flutter**, ☕ café e muita **paciência com Gradle** 😅
 📍 Brasil 🇧🇷
 
----
-
-## 📜 Licença
-
-Este projeto é licenciado sob a [MIT License](LICENSE).
-
----
-
-## ⭐ Contribuição
-
-Quer contribuir?
-
-* Faça um fork 🍴
-* Crie uma branch: `git checkout -b feature/nome-da-sua-feature`
-* Envie um PR 🚀
 
